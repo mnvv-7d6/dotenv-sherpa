@@ -1,6 +1,5 @@
-package io.github.minwooouni886_ui.sherpa;
+package sherpa;
 
-import net.schmizz.sshj.connection.channel.direct.Session;
 import picocli.CommandLine;
 
 @CommandLine.Command(name = "sherpa", mixinStandardHelpOptions = true, subcommands = { HashCommand.class})
