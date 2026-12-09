@@ -1,7 +1,5 @@
-package io.github.minwooouni886_ui.sherpa;
+package sherpa;
 
-import picocli.CommandLine.Model.CommandSpec;
-import picocli.CommandLine.Spec;
 import picocli.CommandLine.Command;
 import picocli.CommandLine.Parameters;
 
@@ -17,6 +15,5 @@ public class HashCommand implements Runnable {
     @Override
     public void run() {
         String hashed = Hasher.sha256(file.toPath());
-        System.out.println(hashed);
     }
 }
