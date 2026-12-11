@@ -7,7 +7,6 @@ import java.io.File;
 
 @Command(name = "hash", mixinStandardHelpOptions = true)
 public class HashCommand implements Runnable {
-
     @Parameters(index = "0", description = "The file to hash")
     private File file;
 

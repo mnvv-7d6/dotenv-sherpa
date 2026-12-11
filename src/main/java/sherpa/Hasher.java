@@ -8,7 +8,6 @@ import java.security.NoSuchAlgorithmException;
 import java.util.HexFormat;
 
 public class Hasher {
-
     static String sha256(Path file) {
         byte[] hashed;
         try {
