@@ -12,7 +12,6 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 public class ConfigLoader {
-
     private static final Logger log = LoggerFactory.getLogger(ConfigLoader.class);
 
     static SherpaConfig load(Path path) throws IOException{

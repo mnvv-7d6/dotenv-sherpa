@@ -8,5 +8,4 @@ public class SherpaConfig {
     public String user;
     public String key;
     public List<TrackedFile> files;
-
 }
